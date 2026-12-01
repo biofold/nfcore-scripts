@@ -29,8 +29,8 @@ differentialabundance.sh: Differential expression of genes starting from salmon 
     -t <transcript_true>
 
     Required Arguments (Positional):
-      1. CASE          - File containig case ids
-      2. CONTROL       - File containig control ids
+      1. CASE          - File containing case ids
+      2. CONTROL       - File containing control ids
       3. MATRIX        - Gene/Transcript count file from rnaseq
       4. GENE_LENGTH   - Gene/Transcript length file from rnaseq
 
@@ -43,3 +43,4 @@ differentialabundance.sh: Differential expression of genes starting from salmon 
       -t TRANSCRIPT=true Transcript Differential Abundance
       -h                 Display this help message
 
+Last update: 2026-12-01
